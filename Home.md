@@ -1,6 +1,5 @@
 |= **Overview of FAST ** |=Links
 |This page describes in details the various input/output options and input/output files for FAST. FAST is an application for efficiently running several gene based analysis methods simultaneously and efficiently on the same data set. The following methods are implemented using both linear regression (for quantitative traits) and logistic regression (for dichotomous traits):
-
 (1) [GWiS](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1002177)  
 (2) [Bimbam](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0030114) 
 
