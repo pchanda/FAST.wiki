@@ -74,7 +74,7 @@
 --logistic-gwis-perm   |	-	 | logistic regression based GWiS with permutation pvalues
 --logistic-bf-perm     |	-	 | logistic regression based Bayes Factors with permutation pvalues
 --logistic-vegas-perm  |	-	 | logistic regression based Vegas with permutation pvalues
-             -         |**Other Regression Based Options** | For more description of the methods, please refer to the [Output File Format Session](https://bitbucket.org/baderlab/fast/wiki/OutputFileFormats)
+||**Other Regression Based Options** | For more description of the methods, please refer to the [Output File Format Session](https://bitbucket.org/baderlab/fast/wiki/OutputFileFormats)
 --sapphoI             |	-	 | sapphoI model for pleiotropy regression
 --sapphoC             |	-	 | sapphoC model for pleiotropy regression
 --cox-snp             |	-	 | single SNP Cox Proportional Hazard test
