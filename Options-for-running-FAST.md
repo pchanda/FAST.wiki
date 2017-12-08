@@ -27,7 +27,7 @@
 --pheno-varcov-file  | File name        | Option for mode = summary, file specifying the variance-covariance for SAPPHO. If not present then SAPPHO will calculate it from --summary-file.
 --compute-ld	     |   0/1	        | For mode=summary, option to compute LD on the fly (default = no). If this option is specified, --hap-file and --pos-file must also be present when mode=summary for methods other than SAPPHO. For SAPPHO, --hap-file is only needed to compute LD on the fly. 
 --n-sample	     |  value	        | For mode=summary MANDATORY option specifying number of samples/individuals to be used in the analysis. Not needed for SAPPHO. 
-       -              | **Input options common for both modes**|    -
+|| **Input options common for both modes**|
 --chr	             | chromosome number| MANDATORY chromosome number for either mode. It should be same as the chromosome number specified in the above input files for either mode. Valid values are 1-22 for autosomal chromosomes and 23 for chromosome X.
 --out-file	     | Filename	         | Output files are prefixed with filename, default = FAST.result
 --gene-set	     | filename	         | File containing gene names and boundaries for either mode. If not specified, FAST will perform single SNP analysis.
@@ -48,7 +48,7 @@
 ||*The following three options are for FAST.2.4 ONLY*
 --num-phenotypes     |	value	         | count of phenotypes for SAPPHO analysis, for SAPPHO methods only (default = 1)
 --sappho-alpha       |  value            | tuning parameter for SAPPHO model prior, should be a number between 0 and 1. Usually left as default. 
-      -               | **Linear Regression Based Analysis Options** | For more description of the methods, please refer to the [Output File Format Session](https://bitbucket.org/baderlab/fast/wiki/OutputFileFormats)
+|| **Linear Regression Based Analysis Options** | For more description of the methods, please refer to the [Output File Format Session](https://bitbucket.org/baderlab/fast/wiki/OutputFileFormats)
 --linear-snp	     | -	         | single snp linear regression for all snps
 --linear-snp-gene    | -	         | single snp linear regression for only the snps in the genes
 --linear-minsnp      | -	         | linear regression based minsnp
@@ -61,7 +61,7 @@
 --linear-gwis-perm   |	-	         | linear regression based GWiS with permutation pvalues
 --linear-bf-perm     |	-	         | linear regression based Bayes Factors with permutation pvalues
 --linear-vegas-perm  |	-	         | linear regression based Vegas with permutation pvalues
-        -             |**Logistic Regression Based Analysis Options** | For more description of the methods, please refer to the [Output File Format Session](https://bitbucket.org/baderlab/fast/wiki/OutputFileFormats)
+||**Logistic Regression Based Analysis Options** | For more description of the methods, please refer to the [Output File Format Session](https://bitbucket.org/baderlab/fast/wiki/OutputFileFormats)
 --logistic-snp	     | -	         | single snp logistic regression for all snps
 --logistic-snp-gene  |	-	         | single snp logistic regression for only the snps in the genes
 --logistic-minsnp    |	-	         | logistic regression based minsnp
