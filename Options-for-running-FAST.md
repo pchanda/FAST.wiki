@@ -3,7 +3,7 @@
 --help	             |       -          |  To see all the options described in this table.
 --mode	             |genotype/summary  |  MANDATORY option specifying the type of input data.
  .                |**mode = genotype** |              .
-|**mode = genotype** |
+||**mode = genotype** |
 --impute2-file	     | File name         |  MANDATORY option for mode = genotype. It specifies the file containing the imputed genotype probabilities in IMPUTE2 format.
 --impute2-info-file  |	File name        | MANDATORY option for mode = genotype. It specifies the file containing the SNP imputation information in IMPUTE2 format.
 --tped-file	     | File name         | MANDATORY option for mode = genotype. It specifies the file containing the genotype dosages for a single chromosome.
