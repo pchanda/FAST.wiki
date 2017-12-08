@@ -2,7 +2,6 @@
 ---------------------|-----------------------------|---
 --help	             |       -          |  To see all the options described in this table.
 --mode	             |genotype/summary  |  MANDATORY option specifying the type of input data.
- .                |**mode = genotype** |              .
 ||**mode = genotype** |
 --impute2-file	     | File name         |  MANDATORY option for mode = genotype. It specifies the file containing the imputed genotype probabilities in IMPUTE2 format.
 --impute2-info-file  |	File name        | MANDATORY option for mode = genotype. It specifies the file containing the SNP imputation information in IMPUTE2 format.
@@ -17,7 +16,7 @@
 ||*The following three options are for FAST.2.4 ONLY*
 --cox-strata         |	value	         | count of factors that CoxPH models are stratified on, for Cox methods only (default = 0)
 --cox-cov            |	value	         | count of covariates for CoxPH models, for Cox methods only (default = 0)
-          -           |**mode = summary** |    -
+||**mode = summary** |
 --summary-file	     | File name         | MANDATORY option for mode = summary. It specifies the file containing the SNP regression coefficients and standard errors. For methods other than SAPPHO: Must be for a single chromosome sorted in increasing order of base-pair positions. For SAPPHO: could be a combination of multiple chromosomes. Please see input file descriptions for further details.
 --multipos-file	     | File name         | Option for mode = summary. It specifies the file containing the SNPs mapped to multiple positions in the genome. Not needed for SAPPHO methods.
 --ld-file	     | File name	 | Option for mode = summary. It specifies the file containing the SNP-SNP LD. For methods other than SAPPHO: this file must be for a single chromosome; must be accompanied by the --allele-file option. Cannot be input when --compute-ld = 1 is specified. For SAPPHO: file can be a combination of multiple chromosomes; if --allele-file is missing, then it is assumed the reference alleles used to calculate LDs were identical to the coding alleles in --summary-file. 
